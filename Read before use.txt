@@ -1,0 +1,61 @@
+==========================================================
+ 3D PRINTING WITH QD - CONFIGURATION FILES
+==========================================================
+
+This repository contains all the configuration files needed
+to print 3D models with QD.
+
+IMPORTANT: Configure ALL settings below BEFORE printing.
+Skipping any step may cause failed prints or damage the printer.
+
+----------------------------------------------------------
+HARDWARE
+----------------------------------------------------------
+- Controller board : Arduino Mega 2560
+- Shield           : RAMPS 1.4
+- Host software    : Repetier-Host
+- Slicer           : Slic3r (built into Repetier-Host)
+
+----------------------------------------------------------
+FILES IN THIS REPOSITORY
+----------------------------------------------------------
+File                      Contents
+------------------------  --------------------------------
+Arduino Mega2560 board    Firmware settings and code for
+                          the Arduino Mega 2560 + RAMPS 1.4
+Repetier Setup            Printer settings for Repetier-Host
+Slic3r Setup              Slicing settings for printing
+                          with QD
+
+----------------------------------------------------------
+SETUP STEPS (follow in order)
+----------------------------------------------------------
+
+STEP 1 - Upload the firmware
+  - Open the "Arduino Mega2560 board" file.
+  - Upload the code to the Arduino Mega 2560 with the
+    Arduino IDE.
+
+STEP 2 - Configure Repetier-Host
+  - Open Repetier-Host > Printer Settings.
+  - Enter the values from the "Repetier Setup" file.
+  - These values were tuned from print tests and the
+    physical dimensions of this printer. Don't change them
+    unless your printer's hardware is different.
+
+STEP 3 - Configure Slic3r
+  - In Repetier-Host, open the Slicer tab and select Slic3r.
+  - Enter the settings from the "Slic3r Setup" file.
+
+STEP 4 - Print
+  - Load your 3D model, slice it with Slic3r, and start
+    the print.
+
+----------------------------------------------------------
+NOTES
+----------------------------------------------------------
+- The settings are tuned for this specific printer. If you
+  use a different printer, you may need to adjust them.
+- Always check the settings again before each print.
+
+==========================================================

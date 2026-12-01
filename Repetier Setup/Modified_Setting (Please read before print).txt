@@ -1,0 +1,97 @@
+==========================================================
+ REPETIER-HOST PRINTER SETTINGS
+ Source: screenshots of Printer Settings dialog
+==========================================================
+
+----------------------------------------------------------
+[CONNECTION]
+----------------------------------------------------------
+Connector ......................... Serial Connection
+Port .............................. COM3
+Baud Rate ......................... 115200
+Transfer Protocol ................. Repetier Protocol
+RTS ............................... Low to High
+DTR ............................... Low to High
+Reset on Emergency ................ Send emergency command and reconnect
+Receive Cache Size ................ 127
+Communication Timeout ............. 40 s
+Use Ping-Pong Communication ....... No
+
+----------------------------------------------------------
+[PRINTER]
+----------------------------------------------------------
+Firmware Type ..................... Repetier-Firmware
+Travel Feed Rate .................. 4800 mm/min
+Z-Axis Feed Rate .................. 1000 mm/min
+Manual Extrusion Speed ............ 2 - 20 mm/s (min - max)
+Manual Retraction Speed ........... 30 mm/s
+Default Extruder Temperature ...... 200 °C
+Default Heated Bed Temperature .... 55 °C
+
+Check Extruder & Bed Temperature .. Yes
+Remove temp. requests from Log .... No
+Temperature Check Interval ........ Every 3 seconds
+
+Park Position X ................... 0 mm
+Park Position Y ................... 0 mm
+Park Position Z min ............... 0 mm
+
+Send ETA to printer display ....... Yes
+Go to Park Position after Job/Kill  No
+Disable Extruder after Job/Kill ... Yes
+Disable Heated Bed after Job/Kill . Yes
+Disable Motors after Job/Kill ..... Yes
+Printer has SD card ............... Yes
+
+Add to comp. Printing Time ........ 8 %
+
+Invert Direction in Controls:
+  X-Axis .......................... No
+  Y-Axis .......................... No
+  Z-Axis .......................... No
+  Flip X and Y .................... No
+
+----------------------------------------------------------
+[EXTRUDER]
+----------------------------------------------------------
+Number of Extruders ............... 1
+Number of Fans .................... 0
+Max. Extruder Temperature ......... 280 °C
+Max. Bed Temperature .............. 120 °C
+Max. Volume per Second ............ 12 mm³/s
+Printer has a Mixing Extruder ..... No
+
+Extruder 1:
+  Name ............................ (blank)
+  Nozzle Diameter ................. 0.4 mm
+  Temperature Offset .............. 0 °C
+  Color ........................... Blue (#0000FF)
+  Offset X ........................ 0 mm
+  Offset Y ........................ 0 mm
+
+----------------------------------------------------------
+[PRINTER SHAPE]
+----------------------------------------------------------
+Printer Type ...................... Classic Printer
+
+Home X ............................ 0
+Home Y ............................ 0
+Home Z ............................ 0
+
+X Min ............................. 0
+X Max ............................. 200
+Y Min ............................. 0
+Y Max ............................. 200
+Z Min ............................. 0
+
+Bed Left .......................... 0
+Bed Front ......................... 0
+
+Print Area Width .................. 100 mm
+Print Area Depth .................. 65 mm
+Print Area Height ................. 100 mm
+
+Border in Autoposition ............ 3 mm
+
+
+----------------------------------------------------------
