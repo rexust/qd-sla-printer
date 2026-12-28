@@ -1,0 +1,16 @@
+
+# Notes for Future Updates
+
+1. **Arduino configuration:** Settings such as stepper motor speed and acceleration can be changed in the `Configuration.h` header file. Take some time to understand these settings before making further improvements.
+
+2. **Speed settings:** Repetier-Host and its slicer have several overlapping speed control settings. It's best to combine them into a single, consistent configuration.
+
+3. **Build plate and reference point:** The printer's build plate size is a rough estimate of the area the laser can move across. An approximate center point was found and used in past experiments (see the photo `CenterPoint_example` in this folder). Setting a fixed reference point in the software is recommended.
+
+4. **Higher-speed printing:** Printing at higher speeds will need suitable laser power settings and more precise closed-loop control.
+
+5. **Laser cover servo:** The servo mounted on top of the laser covers it during travel moves. The generated G-code is processed by a Python script that finds travel moves and activates the servo when needed. For future work, consider either:
+   - controlling the laser power directly through the Arduino CNC module, or
+   - building the Python script into the software.
+
+6. **Mech Configuration:** A photo of the motor used is attached into this folder (see the photo `Motor used` in this folder). T8 lead screw with a pitch of 2mm is used in this printer.

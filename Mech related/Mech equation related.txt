@@ -1,0 +1,4 @@
+Lead screw related
+pitch x no. of turns = distance moved 
+
+
